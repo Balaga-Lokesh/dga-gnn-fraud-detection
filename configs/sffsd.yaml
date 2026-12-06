@@ -1,0 +1,18 @@
+# S-FFSD credit-card transactions (src/data_sffsd.py). No official DGA-GNN config exists for this
+# dataset, so we start from the YelpChi settings (the larger of the two benchmarks) and tune k and z
+# with a sweep, selecting on validation AP only.
+# k: 32 -> 4 after session 3 (validation AP: k4 74.87, k8 74.43, k16 74.05, k32 72.52, k64 71.73; 3 seeds).
+# z: 0.025 -> 0.2 after session 4 at k = 4 (validation AP: z0.025 74.87, z0.05 74.98, z0.1 75.38, z0.2 75.77, z0.4 74.58; 3 seeds).
+dataset: sffsd
+k: 4
+z: 0.2
+binning: dt
+grouping: dynamic
+hidden: 64
+n_head: 2
+p: 0.3
+bs: 256
+lr: 0.001
+weight_decay: 0.0005
+max_epochs: 1000
+patience: 25

@@ -1,0 +1,3 @@
+This run was meant to be sweep_z0.05 at k = 4, but it started before configs/sffsd.yaml was changed from k = 32 to k = 4 (see config.json: k = 32).
+Renamed so it is not mistaken for the k = 4 sweep and so --skip_done re-runs sweep_z0.05 at k = 4.
+It is still a valid k = 32, z = 0.05 result (3 seeds).

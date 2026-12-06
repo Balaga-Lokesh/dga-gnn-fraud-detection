@@ -1,0 +1,28 @@
+{
+  "dataset": "yelpchi",
+  "models": [
+    "rf",
+    "mlp",
+    "gcn",
+    "sage"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "binning": "none",
+  "k": 4,
+  "hidden": 64,
+  "p": 0.3,
+  "bs": 256,
+  "lr": 0.001,
+  "gnn_lr": 0.005,
+  "weight_decay": 0.0005,
+  "max_epochs": 1000,
+  "patience": 25,
+  "gnn_patience": 100,
+  "model": "gcn"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "amazon",
+  "k": 4,
+  "z": 0.05,
+  "binning": "none",
+  "grouping": "none",
+  "hidden": 128,
+  "n_head": 1,
+  "p": 0.3,
+  "bs": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "max_epochs": 1000,
+  "patience": 25,
+  "history": 10,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tag": "abl_no_binning_no_grouping",
+  "leaky_select": false,
+  "select": "loss",
+  "skip_done": true,
+  "device": "cuda"
+}

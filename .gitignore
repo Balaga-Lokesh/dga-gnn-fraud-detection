@@ -1,0 +1,33 @@
+# Python / Node environments and caches
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+app/web/dist/
+*.tsbuildinfo
+
+# Datasets belong to their original authors: download them (see README), do not commit
+datasets/
+
+# Trained weights are large; configs, histories and results.json are kept
+experiments/**/*.pt
+# except the final S-FFSD models (6 MB), used by scripts/verify_sffsd.py and the app export
+!experiments/sffsd_final_*/*.pt
+src/src_zip.zip
+# App artifacts are rebuilt from the data and the final model (python src/serving.py --export)
+app/artifacts/
+
+# Third-party papers (copyrighted)
+papers/
+
+
+# Editor files
+.vscode/
+.idea/
+*.log
+~$*
+Thumbs.db
+
+# Report, slides and other documents are kept locally, not in the repository
+docs/
+presentation/

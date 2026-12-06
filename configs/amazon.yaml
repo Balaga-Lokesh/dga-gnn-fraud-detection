@@ -1,0 +1,14 @@
+# Hyper-parameters from the official DGA-GNN config (configs/amazon.yaml)
+dataset: amazon
+k: 4            # bins per attribute (decision-tree leaves)
+z: 0.05         # grouping threshold: p > z -> fraud group
+binning: dt     # dt | quantile | none
+grouping: dynamic   # dynamic | static | none
+hidden: 128
+n_head: 1
+p: 0.3
+bs: 32
+lr: 0.001
+weight_decay: 0.0005
+max_epochs: 1000
+patience: 25

@@ -1,0 +1,13 @@
+# Install PyTorch first (CUDA 12.8 build, needed for RTX 50-series):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# then:
+#   pip install -r requirements.txt
+numpy
+scipy
+pandas
+scikit-learn
+pyyaml
+tqdm
+matplotlib
+fastapi
+uvicorn
